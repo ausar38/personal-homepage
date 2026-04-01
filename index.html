@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="chat-api-endpoint" content="https://vibe-doppel.jiangyongchen.workers.dev" />
+    <title>江咏宸 · 个人主页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="page-art" aria-hidden="true"></div>
+      <header class="topbar">
+        <div class="topbar-inner">
+          <nav class="nav-tabs" aria-label="站内导航">
+            <button type="button" class="nav-tab nav-tab--active" data-nav="panel-basic" data-i18n="nav_basic">
+              基础信息
+            </button>
+            <button type="button" class="nav-tab" data-nav="panel-edu" data-i18n="nav_edu">教育经历</button>
+            <button type="button" class="nav-tab" data-nav="panel-intern" data-i18n="nav_intern">实习经历</button>
+            <button type="button" class="nav-tab" data-nav="panel-pubs" data-i18n="nav_pubs">发布文章 / 专利</button>
+            <button type="button" class="nav-tab" data-nav="panel-doppel" data-i18n="nav_doppel">数字分身</button>
+          </nav>
+          <div class="topbar-right" role="group" aria-label="语言切换">
+            <div class="lang-switch">
+              <button type="button" class="lang-btn lang-btn--active" data-lang="zh" aria-pressed="true">中</button>
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <header class="hero">
+        <div class="hero-left">
+          <div class="avatar" aria-hidden="true">
+            <img
+              class="avatar-img"
+              src="assets/avatar.png"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <h1 class="name" data-i18n="hero_name">江咏宸</h1>
+          <p class="tagline" data-i18n="hero_tagline">东京大学 · 微流控方向研究生</p>
+
+          <div class="hero-badges" role="list" aria-label="关键标签">
+            <div class="badge" role="listitem" data-i18n="badge_1">微流控</div>
+            <div class="badge" role="listitem" data-i18n="badge_2">复合疏水表面</div>
+            <div class="badge" role="listitem" data-i18n="badge_3">半导体工艺</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="panel panel--active" id="panel-basic" data-panel="panel-basic">
+          <div class="card">
+            <h2 class="card-title" data-i18n="sec_basic_title">基础信息</h2>
+            <div class="fact-list">
+              <div class="fact">
+                <span class="label" data-i18n="basic_identity_l">身份</span>
+                <span class="value" data-i18n="basic_identity_v">研究生（东京大学）</span>
+              </div>
+              <div class="fact">
+                <span class="label" data-i18n="basic_hometown_l">家乡</span>
+                <span class="value" data-i18n="basic_hometown_v">中国北京</span>
+              </div>
+              <div class="fact">
+                <span class="label" data-i18n="basic_birth_l">生日</span>
+                <span class="value" data-i18n="basic_birth_v">2002年12月3日</span>
+              </div>
+              <div class="fact">
+                <span class="label" data-i18n="basic_now_l">最近在忙</span>
+                <span class="value" data-i18n="basic_now_v">
+                  复合疏水表面相关研究 · 苹果公司实习 · 学习 vibe coding
+                </span>
+              </div>
+              <div class="fact">
+                <span class="label" data-i18n="basic_focus_l">长期关注</span>
+                <span class="value" data-i18n="basic_focus_v">半导体工艺</span>
+              </div>
+              <div class="fact">
+                <span class="label" data-i18n="basic_interest_l">兴趣</span>
+                <span class="value" data-i18n="basic_interest_v">羽毛球 · 电子游戏 · 学习新事物</span>
+              </div>
+              <div class="fact">
+                <span class="label" data-i18n="basic_note_l">一个小特点</span>
+                <span class="value" data-i18n="basic_note_v">做事很认真</span>
+              </div>
+              <div class="fact fact--quote">
+                <span class="label" data-i18n="basic_quote_l">一句话</span>
+                <span class="value" data-i18n="basic_quote_v">把科研拆成可执行的小步骤，把兴趣变成长期积累。</span>
+              </div>
+              <div class="fact fact--contact">
+                <span class="label" data-i18n="basic_contact_l">联系方式</span>
+                <span class="value" data-i18n="basic_contact_v" data-i18n-html="br">
+                  TEL：+86 18513327495 或 +81 08046320204<br />
+                  邮箱：jyongchen1203@g.ecc.u-tokyo.ac.jp
+                </span>
+              </div>
+              <div class="fact">
+                <span class="label" data-i18n="basic_visitors_l">主页更适合谁看</span>
+                <span class="value" data-i18n="basic_visitors_v">朋友 · 面试官</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-edu" data-panel="panel-edu" hidden>
+          <div class="card edu-card">
+            <h2 class="card-title" data-i18n="sec_edu_title">教育经历</h2>
+
+            <div class="edu-block">
+              <h3 class="edu-school" data-i18n="edu_ustc_h">中国科学技术大学</h3>
+              <p class="edu-tag" data-i18n="edu_ustc_tag">本科 · 流体力学</p>
+
+              <figure class="edu-photo edu-photo--snap">
+                <div class="edu-photo-frame edu-photo-frame--snap">
+                  <img src="assets/edu-ustc-grad.png" alt="" loading="lazy" />
+                </div>
+                <figcaption data-i18n="cap_ustc_grad"></figcaption>
+              </figure>
+
+              <article class="edu-project">
+                <h4 class="edu-project-title" data-i18n="edu_ustc_p1_title"></h4>
+                <p class="edu-project-meta" data-i18n="edu_ustc_p1_meta"></p>
+                <p class="edu-project-desc" data-i18n="edu_ustc_p1_desc"></p>
+              </article>
+
+              <article class="edu-project">
+                <h4 class="edu-project-title" data-i18n="edu_ustc_p2_title"></h4>
+                <p class="edu-project-meta" data-i18n="edu_ustc_p2_meta"></p>
+                <p class="edu-project-desc" data-i18n="edu_ustc_p2_desc"></p>
+              </article>
+
+              <article class="edu-project">
+                <h4 class="edu-project-title" data-i18n="edu_ustc_p3_title"></h4>
+                <p class="edu-project-meta" data-i18n="edu_ustc_p3_meta"></p>
+                <p class="edu-project-desc" data-i18n="edu_ustc_p3_desc"></p>
+              </article>
+              <figure class="edu-photo edu-photo--sci">
+                <div class="edu-photo-frame edu-photo-frame--sci">
+                  <img src="assets/edu-ustc-rm.png" alt="" loading="lazy" />
+                </div>
+                <figcaption data-i18n="cap_ustc_rm"></figcaption>
+              </figure>
+            </div>
+
+            <div class="edu-block">
+              <h3 class="edu-school" data-i18n="edu_twente_h">特温特大学 · 交换生</h3>
+              <p class="edu-tag" data-i18n="edu_twente_tag">荷兰 · 2024</p>
+
+              <figure class="edu-photo edu-photo--snap">
+                <div class="edu-photo-frame edu-photo-frame--snap">
+                  <img src="assets/edu-twente-team.png" alt="" loading="lazy" />
+                </div>
+                <figcaption data-i18n="cap_twente_team"></figcaption>
+              </figure>
+
+              <article class="edu-project">
+                <h4 class="edu-project-title" data-i18n="edu_twente_p1_title"></h4>
+                <p class="edu-project-meta" data-i18n="edu_twente_p1_meta"></p>
+                <p class="edu-project-desc" data-i18n="edu_twente_p1_desc"></p>
+              </article>
+
+              <figure class="edu-photo edu-photo--sci">
+                <div class="edu-photo-frame edu-photo-frame--sci">
+                  <img src="assets/edu-twente-piv.png" alt="" loading="lazy" />
+                </div>
+                <figcaption data-i18n="cap_twente_piv"></figcaption>
+              </figure>
+            </div>
+
+            <div class="edu-block">
+              <h3 class="edu-school" data-i18n="edu_utokyo_h">东京大学</h3>
+              <p class="edu-tag" data-i18n="edu_utokyo_tag">研究生 · Mouterde Lab</p>
+
+              <figure class="edu-photo edu-photo--sci">
+                <div class="edu-photo-frame edu-photo-frame--sci">
+                  <img src="assets/edu-utokyo-sem.png" alt="" loading="lazy" />
+                </div>
+                <figcaption data-i18n="cap_utokyo_sem"></figcaption>
+              </figure>
+
+              <article class="edu-project">
+                <h4 class="edu-project-title" data-i18n="edu_utokyo_p1_title"></h4>
+                <p class="edu-project-meta" data-i18n="edu_utokyo_p1_meta"></p>
+                <p class="edu-project-desc" data-i18n="edu_utokyo_p1_desc"></p>
+              </article>
+
+              <figure class="edu-photo edu-photo--sci">
+                <div class="edu-photo-frame edu-photo-frame--sci">
+                  <img src="assets/edu-droplet.png" alt="" loading="lazy" />
+                </div>
+                <figcaption data-i18n="cap_utokyo_droplet"></figcaption>
+              </figure>
+
+              <figure class="edu-photo edu-photo--snap">
+                <div class="edu-photo-frame edu-photo-frame--snap">
+                  <img src="assets/edu-utokyo-lab.png" alt="" loading="lazy" />
+                </div>
+                <figcaption data-i18n="cap_utokyo_lab"></figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-intern" data-panel="panel-intern" hidden>
+          <div class="card">
+            <h2 class="card-title" data-i18n="sec_intern_title">实习经历</h2>
+            <div class="intern-block">
+              <h3 class="intern-name" data-i18n="intern_apple_title">Apple</h3>
+              <p class="intern-meta muted" data-i18n="intern_apple_meta">2026 · 光学涂层方向</p>
+              <p class="intern-desc" data-i18n="intern_apple_body">
+                与复合疏水表面、材料与工艺相关的实习经历。因保密协议，团队与项目细节不在此公开；合作或咨询可发邮件联系。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-pubs" data-panel="panel-pubs" hidden>
+          <div class="card">
+            <h2 class="card-title" data-i18n="sec_pubs_title">发布文章 / 专利</h2>
+            <ol class="cite-list">
+              <li class="cite" data-i18n="pub_1"></li>
+              <li class="cite" data-i18n="pub_2"></li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-doppel" data-panel="panel-doppel" hidden>
+          <div class="card chat-card" aria-label="数字分身聊天区">
+            <div class="chat-header">
+              <div>
+                <h2 class="card-title" style="margin-bottom: 4px" data-i18n="chat_title">数字分身</h2>
+                <div class="muted" data-i18n="chat_sub">
+                  向我提问：背景、在做什么、怎么联系等。回答由模型生成，事实以本页文字为准。
+                </div>
+              </div>
+              <div class="persona-pill" title="数字分身">
+                <span class="dot" aria-hidden="true"></span>
+                <span data-i18n="chat_pill">江咏宸 · 数字分身</span>
+              </div>
+            </div>
+
+            <div class="chat-body" id="chatBody" aria-live="polite">
+              <div class="message message-bot">
+                <div class="bubble" id="chatWelcomeMsg" data-i18n="chat_welcome">
+                  你好，我是江咏宸的数字分身～可以问我最近在忙什么、学业与实习、怎么联系等。想问什么直接说就好。
+                </div>
+              </div>
+            </div>
+
+            <div class="suggestions" aria-label="快捷提问">
+              <button
+                class="chip"
+                type="button"
+                data-i18n="chip_1"
+                data-prompt="你做过哪些研究？"
+                data-prompt-en="What research have you done?"
+              >
+                你做过哪些研究？
+              </button>
+              <button
+                class="chip"
+                type="button"
+                data-i18n="chip_2"
+                data-prompt="你希望将来在哪工作？"
+                data-prompt-en="Where do you want to work in the future?"
+              >
+                你希望将来在哪工作？
+              </button>
+              <button
+                class="chip"
+                type="button"
+                data-i18n="chip_3"
+                data-prompt="怎么联系你？"
+                data-prompt-en="How can I reach you?"
+              >
+                怎么联系你？
+              </button>
+            </div>
+
+            <form class="chat-input" id="chatForm">
+              <label class="sr-only" for="chatText">输入你的问题</label>
+              <input
+                id="chatText"
+                name="chatText"
+                type="text"
+                data-i18n="chat_placeholder"
+                placeholder="输入问题，按 Enter 发送"
+                autocomplete="off"
+              />
+              <button class="btn btn-primary" type="submit" data-i18n="chat_send">发送</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="muted" data-i18n="footer_note">本站为个人主页；内容会不定期更新。</div>
+      </footer>
+    </div>
+
+    <script src="./page.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

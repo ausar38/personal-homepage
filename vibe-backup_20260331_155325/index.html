@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="chat-api-endpoint" content="" />
+    <title>江咏宸 · 个人主页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero-left">
+          <div class="avatar" aria-hidden="true">
+            <img
+              class="avatar-img"
+              src="C:\Users\16264\.cursor\projects\c-Users-16264-OneDrive-Desktop-vibe-coding/assets/c__Users_16264_AppData_Roaming_Cursor_User_workspaceStorage_7579ed3005beecf5b038df258e2499ea_images___-b4ee825b-43e1-46b9-8a93-4360380f703d.png"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <h1 class="name">江咏宸</h1>
+          <p class="tagline">一个东京大学就读的微流控专业学生</p>
+
+          <div class="hero-badges" role="list" aria-label="关键标签">
+            <div class="badge" role="listitem">微流控 · 研究</div>
+            <div class="badge" role="listitem">复合疏水表面</div>
+            <div class="badge" role="listitem">苹果光学涂层实习</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="card">
+          <h2 class="card-title">关于我</h2>
+          <div class="about-grid">
+            <div class="about-item">
+              <div class="label">我现在主要在做</div>
+              <div class="value">制作复合疏水表面 · 在苹果进行光学涂层实习</div>
+            </div>
+            <div class="about-item">
+              <div class="label">兴趣</div>
+              <div class="value">羽毛球 · 电子游戏 · 学习新事物</div>
+            </div>
+            <div class="about-item">
+              <div class="label">记忆点</div>
+              <div class="value">做事很认真</div>
+            </div>
+            <div class="about-item">
+              <div class="label">一句话</div>
+              <div class="value">把科研拆成可执行的小步骤，把兴趣变成长期积累。</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">个人信息展示区</h2>
+          <div class="info-grid">
+            <div class="info-item">
+              <div class="label">职业或身份（数字分身也会知道）</div>
+              <div class="value">研究所</div>
+            </div>
+            <div class="info-item">
+              <div class="label">最近在做的事（数字分身）</div>
+              <div class="value">学习 vibe coding</div>
+            </div>
+            <div class="info-item">
+              <div class="label">擅长或关心的方向（数字分身）</div>
+              <div class="value">半导体工艺 · AI 辅助的生产力提升</div>
+            </div>
+            <div class="info-item">
+              <div class="label">主要访客</div>
+              <div class="value">朋友 · 面试官</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card chat-card" aria-label="数字分身聊天区">
+          <div class="chat-header">
+            <div>
+              <h2 class="card-title" style="margin-bottom: 4px;">数字分身聊天区</h2>
+              <div class="muted">可选真实对话：配置 API 后将调用 OpenAI；未配置则使用演示规则。</div>
+            </div>
+            <div class="persona-pill" title="数字分身设定">
+              <span class="dot" aria-hidden="true"></span>
+              江咏宸 · 数字分身
+            </div>
+          </div>
+
+          <div class="chat-body" id="chatBody" aria-live="polite">
+            <div class="message message-bot">
+              <div class="bubble">
+                你好，我是你的数字分身。我知道你在研究所、最近在学习 vibe coding，也关注半导体工艺和 AI 辅助生产力。你想先聊哪一块？
+              </div>
+            </div>
+          </div>
+
+          <div class="suggestions" aria-label="快捷提问">
+            <button class="chip" type="button" data-prompt="你做过哪些研究？">你做过哪些研究？</button>
+            <button class="chip" type="button" data-prompt="你希望将来在哪工作？">你希望将来在哪工作？</button>
+            <button class="chip" type="button" data-prompt="怎么练习你？">怎么练习你？</button>
+          </div>
+
+          <form class="chat-input" id="chatForm">
+            <label class="sr-only" for="chatText">输入你的问题</label>
+            <input
+              id="chatText"
+              name="chatText"
+              type="text"
+              placeholder="输入问题，按 Enter 发送"
+              autocomplete="off"
+            />
+            <button class="btn btn-primary" type="submit">发送</button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="muted">
+          提示：这是可预览的第一版原型。你可以直接打开 `index.html` 查看效果。
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+
