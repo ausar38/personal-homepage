@@ -1,8 +1,6 @@
-name = "vibe-doppel"
-main = "cloudflare-worker.js"
-compatibility_date = "2024-01-01"
-
-[vars]
-# 可选：你也可以在请求里传 model，这里只是默认值示例
-# OPENAI_MODEL = "gpt-4o-mini"
+name = "personal-homepage"
+compatibility_date = "2026-04-01"
+[assets]
+directory = "."
+not_found_handling = "single-page-application"
 
